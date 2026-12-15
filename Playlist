@@ -259,9 +259,17 @@ https://files.catbox.moe/scx9sh.mp4
 # PILDUN U17
 # ==============================
 
-#EXTINF:-1 tvg-id="dj2ryohlz6g8q1z" tvg-name="World Tour Finals, Mixed Doubles" tvg-logo="https://xoilaczmz.co/truc-tiep/feng-yanzhe-huang-dongping-vs-thom-gicquel-delphine-delrue-luc-1620-ngay-13-12-2026/" logo="https://xoilaczmz.co/truc-tiep/feng-yanzhe-huang-dongping-vs-thom-gicquel-delphine-delrue-luc-1620-ngay-13-12-2026/" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",World Tour Finals, Mixed Doubles
-https://live1.quickscoreboardz.com/live/channel60.m3u8?wsSecret=489bd4b60ea15a79f4feb655af0c8310&wsABSTime=1797206149
-https://live1.quickscoreboardz.com/live/channel60.m3u8
+#EXTINF:-1 tvg-id="2y8m4zh5l5epql0" tvg-name="Hồ Chí Minh vs Kuching City FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 18:00 WIB] [ASEAN Club Championship (Shopee Cup)] Hồ Chí Minh vs Kuching City FC
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797329541-0-0-b616fc0a045438f9f01ff92545cbfcda
+
+#EXTINF:-1 tvg-id="y0or5jh9xln2qwz" tvg-name="Manila Digger FC vs Buriram United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 18:00 WIB] [ASEAN Club Championship (Shopee Cup)] Manila Digger FC vs Buriram United
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797329541-0-0-b616fc0a045438f9f01ff92545cbfcda
+
+#EXTINF:-1 tvg-id="965mkyhk9pjzr1g" tvg-name="Borneo FC Samarinda vs Ratchaburi" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 19:00 WIB] [ASEAN Club Championship (Shopee Cup)] Borneo FC Samarinda vs Ratchaburi
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797329541-0-0-b616fc0a045438f9f01ff92545cbfcda
+
+#EXTINF:-1 tvg-id="l7oqdehjnw45r51" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kjw2r09h26krz84/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kjw2r09h26krz84/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] [FIFA Intercontinental Cup] PSG vs Mamelodi Sundowns
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797329542-0-0-355e7cfb0148d450261d63d304aa06d4
 
 # ==============================
 # BRI LIGA 1
@@ -938,28 +946,64 @@ https://files.catbox.moe/scx9sh.mp4
 # =============================
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/S5kClAk.jpeg" tvg-id="itzplay.id" group-title="beIN Sports",beIN Sports Arabia 1
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar1.m3u8
+#EXTINF:-1 tvg-id="beINSports.qa@MENA" tvg-name="beIN Sports (720p)" tvg-logo="https://i.imgur.com/RLrMBlm.png" logo="https://i.imgur.com/RLrMBlm.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
 https://files.catbox.moe/scx9sh.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rQsnQpm.jpeg" tvg-id="itzplay.id" group-title="beIN Sports",beIN Sports Arabia 2
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar2.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@MENA" tvg-name="beIN Sports 1 (720p)" tvg-logo="https://i.imgur.com/Vtk2cGI.png" logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 1 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 https://files.catbox.moe/scx9sh.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GibgpKE.jpeg" tvg-id="itzplay.id" group-title="beIN Sports",beIN Sports Arabia 3
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar3.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@France" tvg-name="beIN Sports 1 France (1080p)" tvg-logo="https://i.imgur.com/Vtk2cGI.png" logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 1 France 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 https://files.catbox.moe/scx9sh.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3PMXV5Y.jpeg" tvg-id="itzplay.id" group-title="beIN Sports",beIN Sports Arabia 4
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar4.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa@MENA" tvg-name="beIN Sports 2 (720p)" tvg-logo="https://i.imgur.com/vUJZSvs.png" logo="https://i.imgur.com/vUJZSvs.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 2 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
 https://files.catbox.moe/scx9sh.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/K1HjohX.jpeg" tvg-id="itzplay.id" group-title="beIN Sports",beIN Sports Arabia 5
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar5.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa@MENA" tvg-name="beIN Sports 3 (720p)" tvg-logo="https://i.imgur.com/UYSMao3.png" logo="https://i.imgur.com/UYSMao3.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 3 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
 https://files.catbox.moe/scx9sh.mp4
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ZOEGY9CVjxPQjuYzlCsyRyQBKFtK4tRWRVUvJ6htWA&s=10" tvg-id="itzplay.id" group-title="beIN Sports",beIN Sports Afc 1
-https://raw.githubusercontent.com/B-inal-123/bein-s/inal-22/BeinAfc.m3u8
+#EXTINF:-1 tvg-id="beINSports4.qa@MENA" tvg-name="beIN Sports 4 (1080p)" tvg-logo="https://i.imgur.com/vwAgJNi.png" logo="https://i.imgur.com/vwAgJNi.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 4 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSports5.qa@MENA" tvg-name="beIN Sports 5 (1080p)" tvg-logo="https://i.imgur.com/2Rha5aY.png" logo="https://i.imgur.com/2Rha5aY.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 5 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSports6.qa@MENA" tvg-name="beIN Sports 6 (1080p)" tvg-logo="https://i.imgur.com/0wBdLYb.png" logo="https://i.imgur.com/0wBdLYb.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 6 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSports7.qa@MENA" tvg-name="beIN Sports 7 (1080p)" tvg-logo="https://i.imgur.com/iODFwZi.png" logo="https://i.imgur.com/iODFwZi.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 7 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSports8.qa@MENA" tvg-name="beIN Sports 8 (1080p)" tvg-logo="https://i.imgur.com/CaFEyVn.png" logo="https://i.imgur.com/CaFEyVn.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports 8 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" tvg-name="beIN Sports English 1 (1080p)" tvg-logo="https://i.imgur.com/uqVwDrB.png" logo="https://i.imgur.com/uqVwDrB.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports English 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA (1080p)" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN SPORTS XTRA 
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD" tvg-name="beIN Sports Xtra 1 (1080p)" tvg-logo="https://i.imgur.com/O9lTxQA.png" logo="https://i.imgur.com/O9lTxQA.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports Xtra 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD" tvg-name="beIN Sports Xtra 2 (1080p)" tvg-logo="https://i.imgur.com/08Y2CW1.png" logo="https://i.imgur.com/08Y2CW1.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN Sports Xtra 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+https://files.catbox.moe/scx9sh.mp4
+
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="beIN SPORTS XTRA en Espanol (1080p)" tvg-logo="https://i.imgur.com/V562tpO.png" logo="https://i.imgur.com/V562tpO.png" group-title="beIN Sports" tvg-country="INT" tvg-language="English" catchup="false",beIN SPORTS XTRA en Espanol 
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 https://files.catbox.moe/scx9sh.mp4
 
 #EXTINF:-1 tvg-id="2618" tvg-name="beIN Sports Haber HD TR" tvg-logo="http://epg.one/img2/2618.png" group-title="beIN Sports",beIN Sports Haber HD TR
